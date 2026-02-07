@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 70. Viết chương trình yêu cầu người dùng nhập chuỗi và in ra tất cả các ký tự có mặt trong chuỗi đó.
+        // 71. Sử dụng Array.concat() để nối hai mảng lại với nhau.
+        // 72. Viết một chương trình yêu cầu người dùng nhập vào một số và kiểm tra nếu nó có phải là số chia hết cho 3 hay không.
+        // 73. Viết một chương trình tìm giá trị tuyệt đối của một số với Math.abs().
+        // 74. Viết chương trình kiểm tra một số có phải là số tự nhiên hay không.
+        // 75. Sử dụng Array.filter() để lọc ra các phần tử lớn hơn 50 trong mảng.
+        // 76. Viết một chương trình tìm số lớn nhất trong mảng sử dụng phương thức Math.max().
+        // 77. Viết một chương trình sử dụng String.includes() để kiểm tra nếu chuỗi chứa từ khóa.
+        // 78. Viết một chương trình yêu cầu người dùng nhập vào tên và kiểm tra tên đó có bắt đầu bằng chữ "A" không.
+        // 79. Viết một chương trình yêu cầu người dùng nhập vào một chuỗi và kiểm tra chuỗi đó có phải là palindrome không.
+        // 80. Kiểm tra và in ra độ dài của một chuỗi, sau đó cắt chuỗi đến độ dài đó.
+        // 81. Tạo một mảng mới chứa các giá trị từ mảng gốc đã thay đổi.
+        // 82. Viết một chương trình kiểm tra các số trong mảng có phải là số chẵn không.
+        // 83. Viết một chương trình kiểm tra chuỗi có phải là chữ số hay không.
+        // 84. Viết chương trình kiểm tra các giá trị trong mảng có phải là số nguyên hay không.
+        // 85. Viết một chương trình yêu cầu người dùng nhập vào tên, sau đó in ra tên của họ viết hoa.
+        // 86. Viết chương trình tìm số nhỏ nhất trong mảng sử dụng phương thức Math.min().
+        // 87. Viết một chương trình tìm phần tử đầu tiên trong mảng.
+        // 88. Sử dụng Array.pop() để loại bỏ phần tử cuối cùng của mảng và in ra.
+        // 89. Viết một chương trình kiểm tra nếu số nhập vào có phải là số nguyên tố không.
+        // 90. Sử dụng vòng lặp for để in ra các phần tử trong mảng từ cuối lên đầu.
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bai 70: Viết chương trình yêu cầu người dùng nhập chuỗi và in ra tất cả các ký tự có mặt trong chuỗi đó.
+        let str = prompt ("Nhập chuỗi: ");
+        for (let i=0 ; i<str.length ; i++) {
+            console.log(str[i]);
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bai 71: Sử dụng Array.concat() để nối hai mảng lại với nhau.
+        const str_01 = [0,1,2,3];
+        const str_02 = [4,5,6,7];
+        const arrayConcat = str_01.concat(str_02);
+        console.log("Nối mảng 1 và màng 2: ",arrayConcat);
+        
+         // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bai 72: Viết một chương trình yêu cầu người dùng nhập vào một số và kiểm tra nếu nó có phải là số chia hết cho 3 hay không.
+        let number = prompt ("Nhap vao 1 so bat ki: ");
+        if (number%3 === 0) {
+            console.log ("số này là số chia hết cho 3");
+        } else 
+        console.log(("số này không chia hết cho 3"));
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        //  Bai 73: Viết một chương trình tìm giá trị tuyệt đối của một số với Math.abs().
+        let number_01 = 9;
+        let result = Math.abs(number_01); 
+        console.log(result);
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bai 74: Viết chương trình kiểm tra một số có phải là số tự nhiên hay không.
+        let number_02 = +prompt ("nhập vào 1 số: ");
+        if (number_02>0 && number_02%1===0) {
+            console.log ("Đây là số tự nhiên");
+        } else {
+            console.log("Không phải số tự nhiên");
+        }
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 75: Sử dụng Array.filter() để lọc ra các phần tử lớn hơn 50 trong mảng.
+        const str_03 = [10,20,30,50,70,90];
+        let arrayFilter = str_03.filter(function(item ) {
+            return item >50;
+        });
+        console.log(arrayFilter);
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 76 :Viết một chương trình tìm số lớn nhất trong mảng sử dụng phương thức Math.max() (em sử dụng vòng lặp do em chưa hiểu về cách dùng math.max ạ)
+        const str_04 = [10,20,30,405,606,330];
+        let max = str_04[0];
+        for (let i=1;i<str_04.length;i++){
+            if(str_04[i] > max) {
+                max = str_04[i];
+            }
+        }
+        console.log(max);
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+        
+        // Bài 77: Viết một chương trình sử dụng String.includes() để kiểm tra nếu chuỗi chứa từ khóa.
+        let str_05 = "Hello Le Van Anh";
+        if (str_05.includes("Anh")) {
+            console.log("Có từ khóa Anh");
+        } else {
+            console.log("Không có từ khóa Anh");
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 78: Viết một chương trình yêu cầu người dùng nhập vào tên và kiểm tra tên đó có bắt đầu bằng chữ "A" không. 
+        let name = prompt ("Nhập tên bạn: ");
+        if (name[0] === "A") {
+            console.log("Tên của bạn bắt đầu bằng chữ A");
+        } else {
+            console.log("Tên của bạn không bắt đầu bằng chữ A");
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 79: Viết một chương trình yêu cầu người dùng nhập vào một chuỗi và kiểm tra chuỗi đó có phải là palindrome không.
+        let str_06 = prompt ("Nhập chuỗi: ");
+        let reverse = "" ;
+        
+        for (let i=str_06.length-1 ; i>=0 ; i--) {
+            reverse += str_06[i];
+        }
+
+        if (reverse === str_06) {
+            console.log("Đây là chuỗi palindrome ");
+        } else {
+            console.log("Đây không phải là chuỗi palindrome");
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 80 : Kiểm tra và in ra độ dài của một chuỗi, sau đó cắt chuỗi đến độ dài đó.
+        let str_07 = prompt ("Nhập chuỗi: ")
+
+        console.log("Độ dài của chuỗi là: ",str_07.length);
+
+        console.log("Cắt đến đúng độ dài đó: ",str_07.slice(0,str_07.length));
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 81: Tạo một mảng mới chứa các giá trị từ mảng gốc đã thay đổi.
+        let arr = [1,2,3,4];
+        let newArray = [];
+
+        for (let i=0 ; i<arr.length ;i++) {
+            newArray = arr.push(arr[i]*2);
+        }
+        console.log(newArray);
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 82: Viết một chương trình kiểm tra các số trong mảng có phải là số chẵn không.
+        let arr_01 = [1,2,3,4,5,6,7,8];
+        for(let i=0; i<arr_01.length  ; i++) {
+            if (arr_01[i] %2 ===0) {
+                console.log(`Số ${arr_01[i]} là số chẵn`);
+            } else {
+                console.log(`Số ${arr_01[i]} là số lẻ`);
+            }
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 83: Viết một chương trình kiểm tra chuỗi có phải là chữ số hay không.
+        let check = prompt("hãy nhập vào đây: ")
+        if(!isNaN(check) && check !== "") {
+            console.log("Chuỗi bạn vừa nhập là chữ số");
+        } else {
+            console.log("Chuỗi bạn vừa nhập không phải là chữ số");
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 84: Viết chương trình kiểm tra các giá trị trong mảng có phải là số nguyên hay không.
+        let arr_02 = [1,2,3,-1,-2,4,-7,-9,100,0.5,0.1,1.5];
+        for (let i=0;i<arr_02.length ;i++) {
+            if (arr_02[i] %1 !==0) {
+                console.log(`Số ${arr_02[i]} không phải số nguyên`);
+            } else {
+                console.log(`Số ${arr_02[i]} là số nguyên`);
+            }
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 85: Viết một chương trình yêu cầu người dùng nhập vào tên, sau đó in ra tên của họ viết hoa.
+        let fullName = prompt("Hãy nhập vào tên của bạn: ");
+        let checkfullName = fullName.toUpperCase();
+        console.log("Tên của bạn khi viết hoa : ",checkfullName);
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 86: Viết chương trình tìm số nhỏ nhất trong mảng sử dụng phương thức Math.min(). (em sử dụng vòng lặp do em chưa hiểu về cách dùng math.min ạ)
+        let str_08 = [1,2,3,4,5,6,9,15,100];
+        let minStr_08 = str_08[0];
+        for (let i = 1;i<str_08.length;i++) {
+            if (minStr_08 > str_08[i]) {
+                minStr_08 = str_08[i];
+            }
+        }
+        console.log("Số nhỏ nhất trong mảng là: ",minStr_08);
+        
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 87: Viết một chương trình tìm phần tử đầu tiên trong mảng.
+        let arr_03 = [1,2,3,4,5,6];
+        console.log("Phần tử đầu tiên trong mảng là: ",arr_03[0]);
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 88: Sử dụng Array.pop() để loại bỏ phần tử cuối cùng của mảng và in ra.
+
+        let arr_04 = [1,2,3,4,5,6,7,8,9,10];
+        let popArray = arr_04.pop();
+
+        console.log("Mảng sau khi xóa phần tử cuối là : ",arr_04);
+        console.log("Phần tử bị xóa là: ",popArray);
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 89: Viết một chương trình kiểm tra nếu số nhập vào có phải là số nguyên tố không.
+        let number_03 = +prompt ("Nhập vào 1 số: ");
+        let isPrime = true;
+        if (number_03<=1) {
+            isPrime=false; 
+        } else {
+            for(let i=2;i<number_03;i++) {
+                if(number_03%i ===0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+        }
+        if (isPrime) {
+            console.log(" Số vừa nhập là số nguyên tố");
+        } else {
+            console.log(" Số vừa nhập không phải là số nguyên tố");
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+        // Bài 90: Sử dụng vòng lặp for để in ra các phần tử trong mảng từ cuối lên đầu.
+        let arr_05 = [1,2,3,4,5];
+        for(let i=arr_05.length-1;i>=0;i--) {
+            console.log(arr_05[i]);
+        }
+
+        // -----------------------------------------------------------------------------------------------------------------------------
+
+    </script>
+</body>
+</html>
